@@ -1,1 +1,688 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<script>document.documentElement.classList.add('js');</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leander Obusan — Computer Science Student &amp; Aspiring Creative</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <!-- CHANGE YOUR NAME HERE -->
+  <a class="brand" href="#home" aria-label="Leander Obusan home">
+    <span class="brand-mark">LO</span>
+    <span>Leander Obusan</span>
+  </a>
+  <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch theme">
+      <span class="theme-icon" id="themeIcon">☼</span>
+    </button>
+    <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="Open navigation menu"
+            aria-controls="navLinks"
+            aria-expanded="false">
+      <span></span>
+    </button>
+  </div>
+</div>
+
+<!-- =====================================================
+     HERO
+     ===================================================== -->
+<section class="hero" id="home">
+  <div class="grid-background"></div>
+  <div class="orb" style="right:-130px; top:18%;"></div>
+
+  <div class="container hero-content">
+    <div class="hero-copy">
+
+      <div class="status">
+        <span class="status-dot"></span>
+        Currently learning &amp; building
+      </div>
+
+      <!-- CHANGE YOUR NAME HERE -->
+      <!-- The name is typed out by js/script.js. To change the name, edit BOTH places:
+           the .typed-sizer text (keeps the layout steady) and the data-first / data-last words. -->
+      <h1 id="typedName" aria-label="Leander Obusan.">
+        <span class="typed-sizer" aria-hidden="true">Leander<br><span>Obusan.</span></span>
+        <span class="typed-live" aria-hidden="true"><span id="typedFirst" data-text="Leander"></span><br><span class="typed-accent"><span id="typedLast" data-text="Obusan."></span></span></span>
+      </h1>
+
+      <p class="hero-subtitle">Computer Science Student &amp; Aspiring Creative</p>
+
+      <p class="hero-description">
+        I'm a first-year Computer Science student who enjoys learning
+        technology and creating visual designs. I'm currently building
+        my programming skills while exploring my passion for graphic design.
+      </p>
+
+      <div class="hero-buttons">
+        <a class="button" href="#projects">View My Work <span aria-hidden="true">&nbsp;↗</span></a>
+        <a class="button secondary" href="#contact">Contact Me <span aria-hidden="true">&nbsp;→</span></a>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="profile-frame">
+
+        <!-- ADD YOUR PROFILE PHOTO HERE: save it as images/profile.jpg (or .jpeg / .png / .webp) -->
+        <div class="profile-image">
+          <img src="images/avatar.gif" alt="Profile portrait of Leander Obusan" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+          <!-- Shown automatically if images/profile.jpg is missing -->
+          <div class="image-placeholder" style="display:none;">
+            <div class="placeholder-inner">
+              <div class="placeholder-icon" aria-hidden="true">◎</div>
+              <strong>Your Profile Photo</strong>
+              <small>Add: images/profile.jpg</small>
+            </div>
+          </div>
+        </div>
+
+        <div class="floating-label">
+          Student
+          <span>Computer Science</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     ABOUT
+     ===================================================== -->
+<section class="section" id="about">
+  <div class="grid-background"></div>
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <span class="eyebrow">Introduction</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <p class="section-description">
+        I am Leander Obusan 18 years old I live at Biringan City. I am interested in computers and technology. 
+        One of my hobbies is playing online games, and I also enjoy listening to music 
+        and a little bit of film/edit when I am bored or for school projects.
+      </p>
+    </div>
+
+    <div class="about-layout reveal">
+      <div class="about-number" aria-hidden="true"></div>
+      <div class="about-text">
+        <p>
+          I'm a first-year Computer Science student currently learning
+          the fundamentals of programming, web development, and
+          programming. I know that Computer Science can be challenging, but I am willing to work hard and learn from my mistakes. 
+          In the future, I hope to become a successful computer professional.
+        </p>
+        <p>
+          I'm still developing my technical skills, so I see every
+          project as an opportunity to practice, make mistakes,
+          understand something new, and improve.
+        </p>
+        <div class="about-highlight">
+          DISCLAIMER: DI TOTOO YAN, BUTOG LANG YAN!
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     LEARNING JOURNEY
+     ===================================================== -->
+<section class="section" id="journey">
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <span class="eyebrow">Progress</span>
+        <h2 class="section-title">My Learning Journey</h2>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <article class="timeline-item reveal">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <div class="timeline-year">2024</div>
+        <div class="timeline-content">
+          <h3>Started Exploring Progamming</h3>
+          <p>Just a beginner in programming, turning confusing and curios into code. still learning, still making mistakes, and still figuring out why my code isn't working. 
+      </article>
+
+      <article class="timeline-item reveal">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <div class="timeline-year">2025</div>
+        <div class="timeline-content">
+          <h3>Continued Creating</h3>
+          <p>Continued improving my creativity, design skills, and experience with visual content through personal practice and creative projects.</p>
+        </div>
+      </article>
+
+      <article class="timeline-item reveal">
+        <span class="timeline-dot" aria-hidden="true"></span>
+        <div class="timeline-year">2026</div>
+        <div class="timeline-content">
+          <h3>Started Computer Science</h3>
+          <p>Started my Computer Science journey and began learning programming, web development, and the foundations of problem-solving.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     SKILLS
+     ===================================================== -->
+<section class="section" id="skills">
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <span class="eyebrow">What I Know</span>
+        <h2 class="section-title">Skills</h2>
+      </div>
+      <p class="section-description">
+        Skills I have developed through creative work, school,
+        personal practice, and continued learning.
+      </p>
+    </div>
+
+    <div class="skills-grid">
+      <article class="skill-card reveal">
+        <div class="skill-icon" aria-hidden="true">✦</div>
+        <h3>Creative Skills</h3>
+        <div class="skill-list">
+          <span class="skill-tag">Basic Film Making</span>
+          <span class="skill-tag">Basic Photo Editing</span>
+          <span class="skill-tag">Visual Content Creation</span>
+        </div>
+      </article>
+
+      <article class="skill-card reveal">
+        <div class="skill-icon" aria-hidden="true">+</div>
+        <h3>Personal Skills</h3>
+        <div class="skill-list">
+
+          <span class="skill-tag">Good listener</span>
+          <span class="skill-tag">Galit sa mayroong tattoo sa lowerback na lalake</span>
+          <span class="skill-tag">Galit sa Priod Cramps</span>
+          <span class="skill-tag">Willingness to Learn</span>
+        </div>
+      </article>
+
+      <article class="skill-card reveal">
+        <div class="skill-icon" aria-hidden="true">&lt;/&gt;</div>
+        <h3>Beginner Technical Skills</h3>
+        <div class="skill-list">
+          <span class="skill-tag">HTML · Beginner</span>
+          <span class="skill-tag">CSS · Beginner</span>
+          <span class="skill-tag">JavaScript · Learning</span>
+          <span class="skill-tag">Basic Computer Skills · Familiar</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- =====================================================
+     EXPERIENCE & ACTIVITIES
+     ===================================================== -->
+<section class="section" id="experience">
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <span class="eyebrow">Experience</span>
+        <h2 class="section-title">Experience &amp; Activities</h2>
+      </div>
+    </div>
+
+    <article class="experience-card reveal">
+      <div class="experience-label">Current Stage</div>
+      <div>
+        <h3>Working at Krusty Crab, Pasay City.</h3>
+        <p>
+          Im currently working at the krusty krab, flipping krabby patties and pretending my life is together.
+           Mr. krabs pays me in pennies, squidward hates my existence, and patrick keeps ordering food he can't afford. 
+           just a hardworking sponge trying to survive the 9-to-5 grind in bikini bottom, one patty at a time.
+        </p>
+        <span class="experience-note">Learning · Flipping · Improving</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- =====================================================
+     EDUCATION
+     ===================================================== -->
+<section class="section" id="education">
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <span class="eyebrow">Education</span>
+        <h2 class="section-title">Where I'm Learning</h2>
+      </div>
+    </div>
+
+    <article class="education-card reveal">
+      <div class="education-content">
+        <span class="label">Current Education</span>
+        <h3>Bachelor of Science in Computer Science</h3>
+        <h4>First-Year Student · Mabini Colleges Inc.</h4>
+        <p>
+          Currently building my foundation in Computer Science while
+          learning programming, web development, and problem-solving.
+        </p>
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- =====================================================
+     PROJECTS
+     ===================================================== -->
+<section class="section" id="projects">
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <span class="eyebrow">Selected Work</span>
+        <h2 class="section-title">My Projects</h2>
+      </div>
+      <p class="section-description">
+        Small projects and creative work that represent where I am
+        in my learning journey today.
+      </p>
+    </div>
+
+    <!-- PROJECT TERM NAV: Prelim / Midterm / Final -->
+    <div class="project-tabs-wrap reveal">
+      <div class="project-tabs" id="projectTabs" role="tablist" aria-label="Filter projects by grading period">
+        <button class="project-tab active" type="button" role="tab" aria-selected="true" data-filter="all">All <span class="tab-count"></span></button>
+        <button class="project-tab" type="button" role="tab" aria-selected="false" data-filter="prelim">Prelim <span class="tab-count"></span></button>
+        <button class="project-tab" type="button" role="tab" aria-selected="false" data-filter="midterm">Midterm <span class="tab-count"></span></button>
+        <button class="project-tab" type="button" role="tab" aria-selected="false" data-filter="pre-final">Pre-Final <span class="tab-count"></span></button>
+        <button class="project-tab" type="button" role="tab" aria-selected="false" data-filter="final">Final <span class="tab-count"></span></button>
+      </div>
+    </div>
+
+    <!-- =================================================================
+         HOW TO ADD ANOTHER PROJECT CARD (any term)
+         1. Copy one whole <article class="project-card ..."> ... </article> block below.
+         2. Paste it right after the last card (inside this projects-grid).
+         3. Change ONLY these things:
+              data-term="prelim"   -> prelim, midterm, or final
+              data-base="images/my-project"  -> your picture name WITHOUT .jpg/.png
+              the title (h3), the short description (p), the tool names
+              data-live="" / data-repo=""    -> optional links for the pop-up buttons
+         Project numbers, the term badge, counts on the tabs and the picture
+         placeholder are filled in automatically.
+         ================================================================= -->
+
+         <!prelim
+    <div class="projects-grid" id="projectsGrid" aria-live="polite">
+      <article class="project-card reveal" data-term="prelim" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/shape.jpg" alt="Preview of Leander's personal portfolio website">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 01</strong><small>Add: images/project1.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 01</span><span class="project-term">Prelim</span></div>
+          <h3>Shapes and Forms</h3>
+          <p>A personal portfolio website created to introduce myself, showcase my skills, and document my learning journey as a Computer Science student.</p>
+          <div class="project-tools">
+            <span class="project-tool">HTML</span>
+            <span class="project-tool">CSS</span>
+            <span class="project-tool">JavaScript</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+      
+      <article class="project-card reveal" data-term="prelim" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/shading.jpg" alt="Preview of Leander's personal portfolio website">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 01</strong><small>Add: images/project1.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 01</span><span class="project-term">Prelim</span></div>
+          <h3>Gray Scale</h3>
+          <p>A personal portfolio website created to introduce myself, showcase my skills, and document my learning journey as a Computer Science student.</p>
+          <div class="project-tools">
+            <span class="project-tool">HTML</span>
+            <span class="project-tool">CSS</span>
+            <span class="project-tool">JavaScript</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+
+      <article class="project-card reveal" data-term="prelim" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/pcmrmc.jpg" alt="Preview of Leander's personal portfolio website">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 01</strong><small>Add: images/project1.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 01</span><span class="project-term">Prelim</span></div>
+          <h3>Sketch your own logo (PCMRMC)</h3>
+          <p>A personal portfolio website created to introduce myself, showcase my skills, and document my learning journey as a Computer Science student.</p>
+          <div class="project-tools">
+            <span class="project-tool">HTML</span>
+            <span class="project-tool">CSS</span>
+            <span class="project-tool">JavaScript</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+
+      <!midterm
+      <div class="projects-grid" id="projectsGrid" aria-live="polite">
+      <article class="project-card reveal" data-term="midterm" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/sleeping fox.png" alt="Preview of Leander's graphic design collection">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 02</strong><small>Add: images/project2.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 02</span><span class="project-term">Midterm</span></div>
+          <h3>Sleeping Fox</h3>
+          <p>A collection of my graphic design works, posters, social media graphics, and other creative projects.</p>
+          <div class="project-tools">
+            <span class="project-tool">Graphic Design</span>
+            <span class="project-tool">Photo Editing</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+
+      <div class="projects-grid" id="projectsGrid" aria-live="polite">
+      <article class="project-card reveal" data-term="midterm" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/swan.jpg" alt="Preview of Leander's graphic design collection">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 01</strong><small>Add: images/project2.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 02</span><span class="project-term">Midterm</span></div>
+          <h3>Graphic Design Collection</h3>
+          <p>A collection of my graphic design works, posters, social media graphics, and other creative projects.</p>
+          <div class="project-tools">
+            <span class="project-tool">Graphic Design</span>
+            <span class="project-tool">Photo Editing</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+
+      <div class="projects-grid" id="projectsGrid" aria-live="polite">
+      <article class="project-card reveal" data-term="midterm" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/fox with shadow.jpg" alt="Preview of Leander's graphic design collection">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 01</strong><small>Add: images/project2.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 02</span><span class="project-term">Midterm</span></div>
+          <h3>Fox with shadow</h3>
+          <p>A collection of my graphic design works, posters, social media graphics, and other creative projects.</p>
+          <div class="project-tools">
+            <span class="project-tool">Graphic Design</span>
+            <span class="project-tool">Photo Editing</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+
+      <!pre-final
+      <div class="projects-grid" id="projectsGrid" aria-live="polite">
+      <article class="project-card reveal" data-term="pre-final" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/nexora logo.jpg" alt="Preview of Leander's graphic design collection">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 01</strong><small>Add: images/project2.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 02</span><span class="project-term">Midterm</span></div>
+          <h3>Nexora logo</h3>
+          <p>A collection of my graphic design works, posters, social media graphics, and other creative projects.</p>
+          <div class="project-tools">
+            <span class="project-tool">Graphic Design</span>
+            <span class="project-tool">Photo Editing</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+
+      <div class="projects-grid" id="projectsGrid" aria-live="polite">
+      <article class="project-card reveal" data-term="pre-final" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/impossible shape.jpg" alt="Preview of Leander's graphic design collection">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 01</strong><small>Add: images/project2.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 02</span><span class="project-term">Midterm</span></div>
+          <h3>Impossible Shape</h3>
+          <p>A collection of my graphic design works, posters, social media graphics, and other creative projects.</p>
+          <div class="project-tools">
+            <span class="project-tool">Graphic Design</span>
+            <span class="project-tool">Photo Editing</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+
+      <div class="projects-grid" id="projectsGrid" aria-live="polite">
+      <article class="project-card reveal" data-term="pre-final" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img src="images/cutie.jpg" alt="Preview of Leander's graphic design collection">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 01</strong><small>Add: images/project2.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div class="project-meta"><span class="project-number">PROJECT 02</span><span class="project-term">Midterm</span></div>
+          <h3>Redraw Image</h3>
+          <p>A collection of my graphic design works, posters, social media graphics, and other creative projects.</p>
+          <div class="project-tools">
+            <span class="project-tool">Graphic Design</span>
+            <span class="project-tool">Photo Editing</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+
+
+      <! final
+      <div class="projects-grid" id="projectsGrid" aria-live="polite">
+      <article class="project-card reveal" data-term="final" data-live="" data-repo=""><!-- data-term: prelim / midterm / final | data-live: link to the finished project | data-repo: GitHub link -->
+        <div class="project-image">
+          <img data-base="images/wala pa" alt="Placeholder preview for future student projects">
+          <div class="project-placeholder" style="display:none;">
+            <div><strong>Project 03</strong><small>Add: images/project3.jpg</small></div>
+          </div>
+        </div>
+        <div class="project-body">
+          <div src="project-meta"><span class="project-number">PROJECT 03</span><span class="project-term">Final</span></div>
+          <h3>Unknown</h3>
+          <p>A collection of future school and programming projects that I will create as I continue learning Computer Science.</p>
+          <div class="project-tools">
+            <span class="project-tool">HTML</span>
+            <span class="project-tool">CSS</span>
+            <span class="project-tool">JavaScript</span>
+          </div>
+          <button class="project-link" type="button" data-open-project aria-haspopup="dialog">View Project <span aria-hidden="true">↗</span></button>
+        </div>
+      </article>
+    </div>
+
+    <p class="projects-empty" id="projectsEmpty" hidden>No projects added for this term yet.</p>
+
+  </div>
+</section>
+
+<!-- =====================================================
+     CERTIFICATES & ACHIEVEMENTS
+     ===================================================== -->
+<section class="section" id="certificates">
+  <div class="container">
+    <div class="section-header reveal">
+      <div>
+        <span class="eyebrow">Milestones</span>
+        <h2 class="section-title">Certificates &amp; Achievements</h2>
+      </div>
+      <p class="section-description">
+        A space for certifications, awards, and milestones that
+        will be added as I continue learning.
+      </p>
+    </div>
+
+    <div class="certificates-grid">
+      <article class="certificate-card reveal">
+        <div class="certificate-icon" aria-hidden="true">◇</div>
+        <h3>Certification of longest sleep</h3>
+        <p>Organization · Year 2025</p>
+        <p class="certificate-empty">Guinness book of world record</p>
+      </article>
+      <article class="certificate-card reveal">
+        <div class="certificate-icon" aria-hidden="true">◇</div>
+        <h3>Top 1 in Battle Royale</h3>
+        <p>Organization · Year 2022-2026</p>
+        <p class="certificate-empty">Grandmaster 1 to Elite 1 Rank.</p>
+      </article>
+      <article class="certificate-card reveal">
+        <div class="certificate-icon" aria-hidden="true">◇</div>
+        <h3>Certification of NCII (Jabbawockeez)</h3>
+        <p>Organization · Year 2026</p>
+        <p class="certificate-empty">Parang sinapian pag gumalaw</p>
+      </article>
+    </div>
+
+    <p class="certificate-note reveal">
+      More certifications and achievements will be added as I continue learning.
+    </p>
+  </div>
+</section>
+
+<!-- =====================================================
+     CONTACT
+     ===================================================== -->
+<section class="section contact-section" id="contact">
+  <div class="container">
+    <div class="contact-box reveal">
+      <span class="eyebrow">Get In Touch</span>
+      <h2>Let's Connect.</h2>
+      <p>
+        I'm always open to learning, collaborating, and connecting
+        with people who share an interest in technology and design.
+      </p>
+
+      <div class="contact-links">
+        <!-- CHANGE YOUR EMAIL HERE -->
+        <a class="contact-link" href="mailto:leanderobusan8@gmail.com" aria-label="Send an email to Leander">
+          <span class="contact-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span>
+          <span class="contact-text"><small>Email</small><strong>leanderobusan8@gmail.com</strong></span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+        <!-- ADD YOUR GITHUB LINK HERE -->
+        <a class="contact-link" href="https://github.com/leanderobusan" target="_blank" rel="noopener noreferrer" aria-label="Leander on GitHub">
+          <span class="contact-icon"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></span>
+          <span class="contact-text"><small>GitHub</small><strong>github.com/leanderobusan</strong></span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+        <!-- ADD YOUR FACEBOOK LINK HERE -->
+        <a class="contact-link" href="https://www.facebook.com/share/1CifE5c791/" target="_blank" rel="noopener noreferrer" aria-label="Leander on Facebook">
+          <span class="contact-icon"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.7V21h2.8z"/></svg></span>
+          <span class="contact-text"><small>Facebook</small><strong>Facebook Profile</strong></span>
+          <span class="contact-arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <!-- SOCIAL LINKS (same as Contact section) -->
+  <div class="footer-social">
+    <a href="mailto:leanderobusan8@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></a>
+    <a href="https://github.com/leanderobusan" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+    <a href="https://www.facebook.com/share/1CifE5c791/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8v3h2.7V21h2.8z"/></svg></a>
+  </div>
+  © 2026 Leander Obusan · Built while learning
+</footer>
+
+<!-- =====================================================
+     PROJECT DETAILS POP-UP (opens from "View Project")
+     Text, image and tools are copied from the clicked project card.
+     To add a real link, fill in data-live="" or data-repo="" on that card.
+     ===================================================== -->
+<dialog class="project-modal" id="projectModal" aria-labelledby="pmTitle">
+  <div class="pm-inner">
+    <button class="pm-close" type="button" aria-label="Close project details" data-close-modal>&times;</button>
+    <div class="pm-media">
+      <img id="pmImg" alt="">
+      <div class="pm-placeholder" id="pmPlaceholder">
+        <div><strong id="pmPhTitle">Project</strong><small>Add your picture in the images/ folder</small></div>
+      </div>
+      <button class="zoom-badge" type="button" id="pmZoom" aria-label="Zoom project image">&#10530; Zoom</button>
+    </div>
+    <div class="pm-body">
+      <div class="project-meta"><span class="project-number" id="pmNumber"></span><span class="project-term" id="pmTerm"></span></div>
+      <h3 id="pmTitle"></h3>
+      <p id="pmDesc"></p>
+      <div class="project-tools" id="pmTools"></div>
+      <div class="pm-actions" id="pmActions"></div>
+      <p class="pm-note" id="pmNote" hidden>Project link coming soon.</p>
+    </div>
+  </div>
+</dialog>
+
+<!-- =====================================================
+     IMAGE VIEWER (zoom / pan) — opens when you click a project picture
+     Mouse: scroll to zoom, drag to move, double-click to zoom in/out
+     Phone: pinch to zoom, drag to move, double-tap to zoom in/out
+     Keyboard: + / - to zoom, 0 to reset, arrow keys to move, Esc to close
+     ===================================================== -->
+<dialog class="image-viewer" id="imageViewer" aria-label="Image viewer">
+  <div class="iv-toolbar">
+    <span class="iv-zoom" id="ivZoom" aria-live="polite">100%</span>
+    <div class="iv-btns">
+      <button type="button" id="ivOut" aria-label="Zoom out">&minus;</button>
+      <button type="button" id="ivIn" aria-label="Zoom in">+</button>
+      <button type="button" id="ivReset" aria-label="Reset zoom">Fit</button>
+      <button type="button" id="ivClose" aria-label="Close image viewer">&times;</button>
+    </div>
+  </div>
+  <div class="iv-stage" id="ivStage">
+    <img id="ivImg" alt="" draggable="false">
+  </div>
+  <p class="iv-hint">Scroll or pinch to zoom &middot; drag to move &middot; double-tap to zoom</p>
+</dialog>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
 
